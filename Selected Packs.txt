@@ -1,0 +1,43 @@
+Vanilla Tweaks Resource Pack
+Version: 1.21
+Packs:
+	SmileyAxolotls
+	DarkUI
+	FlintTippedArrows
+	RedstoneWireFix
+	DripleafFixBig
+	ConsistentBucketFix
+	ConsistentTadpoleBucket
+	ConsistentDecorPot
+	DripleafFixSmall
+	PixelConsistentSigns
+	CactusBottomFix
+	ItemHoldFix
+	JappaObserver
+	JappaStatsIcons
+	ColoredGlintRed
+	PingColorIndicator
+	BorderlessStainedGlass
+	LowerShield
+	LowerFire
+	VisualWaxedCopperItems
+	Age25Kelp
+	VisualHoney
+	RandomMossRotation
+	RandomSunflowerRotation
+	LowerPaths
+	CircleLogTops
+	FancySunflowers
+	ClearerWater
+	SmoothDirt
+	HDShieldBanners
+	MossCarpetOverhang
+	FencierFences
+	GoldenCrown
+	CopperToolOxidization
+	SplashXpBottle
+	UniqueDyes
+	PalettelessDyes
+
+Combined packs:
+	PalettelessDyes+UniqueDyes
