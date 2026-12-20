@@ -1,8 +1,0 @@
-{
-  "parent": "ldars:item/cryo/cryo_tube_big",
-	"display": {
-		"head": {
-			"translation": [16, 0, 0]
-		}
-	}
-}

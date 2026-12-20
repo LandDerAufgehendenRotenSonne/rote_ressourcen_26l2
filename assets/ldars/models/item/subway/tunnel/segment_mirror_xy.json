@@ -1,8 +1,0 @@
-{
-    "parent": "ldars:item/subway/tunnel/segment",
-	"display": {
-		"head": {
-			"translation": [15, 0, -16]
-		}
-	}
-}

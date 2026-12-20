@@ -1,6 +1,0 @@
-{
-  "parent": "ldars:item/pneumatic_tube_system/tube",
-  "textures": {
-    "base": "ldars:item/pneumatic_tube_system/containers/black"
-  }
-}
